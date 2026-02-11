@@ -1,0 +1,11 @@
+.DS_STORE
+target
+wasm
+node_modules
+.env
+artifacts-zk
+cache-zk
+typechain-types
+frontend/dist
+backend/elf
+.claude
